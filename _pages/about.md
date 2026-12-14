@@ -17,11 +17,12 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
-I am a CS Ph.D. candidate at the University of Maryland’s [Computational Linguistics and Information Processing (CLIP) lab](https://wiki.umiacs.umd.edu/clip/index.php/Main_Page), advised by [Wei Ai](https://aiwei.me/).
-My research interests are Natural Language Processing (NLP) and Computational Social Science.
-I am interested in uncovering patterns from data and investigate how these patterns correlate with human behaviors, particularly in education and social media contexts.
-I also study how such patterns influence the behaviors of language models.
-At UMD, I also closely work with [Jing Liu](https://www.jingliu.info/), [Louiqa Raschid](https://users.umiacs.umd.edu/~louiqa/), [Vanessa Frias-Martinez](https://vanessafriasmartinez.umiacs.io/), and [Furong Huang](https://furong-huang.com/).
+I am an incoming **AI Evaluation Scientist** at the University of Maryland (UMD), where I will develop a benchmark for AI-assisted instructional coaching.
 
-In the past, I have interned at Adobe Research. Previously, I graduated from Johns Hopkins University with M.S.E in Computer Science, where I worked with [Mark Dredze](https://www.cs.jhu.edu/~mdredze/) at [Center for Language and Speech Processing](https://www.clsp.jhu.edu/).
-I obtained my B.E in Computer Science from Southwest University, where I worked with [Yong Deng](https://scholar.google.com/citations?user=Zuhod6sAAAAJ&hl=en) on Complex Network, and [Tao Zhou](https://scholar.google.com/citations?user=MXgWgmEAAAAJ&hl=en) on Human Mobility.
+My research focuses on how **domain expertise** can inform the development and use of **large language models (LLMs)**. I develop computational methods for *measuring* human behavior and study how to guide LLMs to *discover* meaningful patterns in text and other unstructured data. I work closely with education researchers and practitioners on teaching quality and instructional coaching.
+
+I conducted my doctoral research in computer science at UMD’s [Computational Linguistics and Information Processing (CLIP) Lab](https://wiki.umiacs.umd.edu/clip/index.php/Main_Page), advised by [Wei Ai](https://aiwei.me/). At UMD, I’ve also collaborated with [Jing Liu](https://www.jingliu.info/), [Louiqa Raschid](https://users.umiacs.umd.edu/~louiqa/), [Vanessa Frias-Martinez](https://vanessafriasmartinez.umiacs.io/), and [Furong Huang](https://furong-huang.com/).
+
+I also interned at Adobe Research, where I worked on LLM-based software automation and multimodal personalization for creative design.
+
+I obtained my M.S.E. in computer science at Johns Hopkins University, where I worked with [Mark Dredze](https://www.cs.jhu.edu/~mdredze/) at the [Center for Language and Speech Processing](https://www.clsp.jhu.edu/). I obtained my B.E. in computer science at Southwest University, where I worked with [Yong Deng](https://scholar.google.com/citations?user=Zuhod6sAAAAJ&hl=en) on complex networks, and [Tao Zhou](https://scholar.google.com/citations?user=MXgWgmEAAAAJ&hl=en) on human mobility.
