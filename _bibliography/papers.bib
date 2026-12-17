@@ -1,6 +1,17 @@
 % Optional media={Covered by <a href="https://example.com/story">Outlet</a>.},
 % adds an expandable Media button. Keep HTML links inside the field.
 
+@inproceedings{xu2026conditional,
+  title={Conditional Hypothesis Generation for LLM-Based Text Analysis with Researcher-Specified Covariates},
+  author={Xu, Paiheng and Liu, Jing and Ai, Wei},
+  booktitle={ICLR},
+  year={2027},
+  venue_display={To appear in ICLR 2027},
+  html={https://arxiv.org/abs/2606.03029},
+  selected=true,
+  abstract={A core goal of computational social science is to discover interpretable differences in how language varies across outcomes of interest, such as political affiliation or instructional quality. Recent LLM-based hypothesis generation methods describe such differences in natural language, but select for globally discriminative patterns without accounting for covariates that shape the data based on researchers’ domain knowledge. When covariates are ignored, selected patterns can reflect confounds rather than differences of substantive interest. We introduce conditional hypothesis generation, a framework that incorporates researcher-specified covariates to steer hypothesis discovery toward differences that hold within relevant subgroups. Two challenges arise: the target subgroup may be underrepresented (stratum imbalance), and the direction of a difference may reverse across subgroups (sign reversal). We propose two econometrics-inspired methods: one introduces feature–covariate interactions to detect sign reversals, and the other applies within-stratum demeaning and inverse-frequency reweighting to equalize underrepresented strata. Synthetic experiments show each method outperforms global baselines in its targeted setting, and expert evaluation on two real-world datasets confirms that covariate-aware generation surfaces more useful hypotheses within relevant subgroups.}
+}
+
 @article{yoo2027more,
   title={More Than Words: A Multimodal AI Analysis of Teacher Praise in Online Tutoring},
   author={Yoo, Jiseung and Xu, Paiheng and Liu, Jing},
@@ -19,17 +30,6 @@
     html={https://arxiv.org/abs/2608.29887},
     abstract={NLP benchmarks multiple-choice question answering (MCQA) via number-right scoring (i.e.,accuracy), but in educational testing, the scoring scheme is a key design choice that dictates which abilities to reward. We examine how alternatives to number right change what MCQA measures with six education-inspired schemes that assess abilities beyond accuracy: distractor elimination, abstention, confidence calibration, and self-correction. On LLM benchmarks, the schemes: 1) shift LLM rankings beyond prompt sensitivity under number right scoring; 2) better predict the LLMs users prefer in LLM Arena; and 3) reveal unique model behaviors, like that GPT-5 rarely abstains and readily self-corrects, while weaker open-weight models often abstain and hesitate to eliminate choices. Given the benefits of alternative scoring schemes, we discuss ways to blueprint them in tasks beyond MCQA.}
   }
-
-@article{xu2026conditional,
-  title={Conditional Hypothesis Generation for LLM-Based Text Analysis with Researcher-Specified Covariates},
-  author={Xu, Paiheng and Liu, Jing and Ai, Wei},
-  journal={arXiv:2606.03029},
-  year={2026},
-  doi={10.48550/arXiv.2606.03029},
-  html={https://arxiv.org/abs/2606.03029},
-  selected=true,
-  abstract={A core goal of computational social science is to discover interpretable differences in how language varies across outcomes of interest, such as political affiliation or instructional quality. Recent LLM-based hypothesis generation methods describe such differences in natural language, but select for globally discriminative patterns without accounting for covariates that shape the data based on researchers’ domain knowledge. When covariates are ignored, selected patterns can reflect confounds rather than differences of substantive interest. We introduce conditional hypothesis generation, a framework that incorporates researcher-specified covariates to steer hypothesis discovery toward differences that hold within relevant subgroups. Two challenges arise: the target subgroup may be underrepresented (stratum imbalance), and the direction of a difference may reverse across subgroups (sign reversal). We propose two econometrics-inspired methods: one introduces feature–covariate interactions to detect sign reversals, and the other applies within-stratum demeaning and inverse-frequency reweighting to equalize underrepresented strata. Synthetic experiments show each method outperforms global baselines in its targeted setting, and expert evaluation on two real-world datasets confirms that covariate-aware generation surfaces more useful hypotheses within relevant subgroups.}
-}
 
 @inproceedings{xu2026does,
   title={Does Geo-co-location Matter? A Case Study of Public Health Conversations during COVID-19},
