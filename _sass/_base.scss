@@ -676,7 +676,7 @@ footer.sticky-bottom {
   }
 
   h2.bibliography {
-    color: var(--global-divider-color);
+    color: color-mix(in srgb, var(--global-divider-color), var(--global-text-color) 18%);
     border-top: 1px solid var(--global-divider-color);
     padding-top: 1rem;
     margin-top: 2rem;
